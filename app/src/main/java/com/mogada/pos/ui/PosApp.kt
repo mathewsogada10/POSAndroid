@@ -10,9 +10,11 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import com.mogada.pos.R
 import com.mogada.pos.features.auth.LoginScreen
 import com.mogada.pos.features.auth.PasswordChangeScreen
 import com.mogada.pos.features.catalog.CatalogScreen
@@ -70,7 +72,7 @@ fun PosApp(model: PosViewModel, darkTheme: Boolean, onThemeChange: (Boolean) -> 
                 title = {
                     Column {
                         Text(
-                            "mogada",
+                            stringResource(R.string.app_name),
                             color = MaterialTheme.colorScheme.primary,
                             fontWeight = FontWeight.SemiBold,
                         )
