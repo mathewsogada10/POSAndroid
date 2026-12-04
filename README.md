@@ -1,6 +1,12 @@
-# Mogada POS Android
+# MOO POS Android
 
 Native Kotlin / Jetpack Compose teller and stock-taking app for `..\POSServices`. Android is **not a WebView** and does not connect directly to PostgreSQL. Web and Android use the same authorization, stock, quote, receipt, till and profit APIs.
+
+## App identity and launcher themes
+
+The Android launcher, sign-in screen and signed-in header use **MOO POS**, defined once in `app\src\main\res\values\strings.xml`. The shopping bag, receipt lines and paid checkmark represent retail checkout. Separate adaptive foreground/background layers support circular, rounded-square and other launcher masks on Android 8+. Android 13+ also receives a dedicated monochrome silhouette with transparent receipt/checkmark details so supported launchers can tint the icon to the user's wallpaper and light/dark theme. Enable **Themed icons** in the device's wallpaper settings where supported; other launchers retain the high-contrast full-color icon.
+
+The application ID remains `com.mogada.pos`: installing an update with the same signing key preserves the existing app's server settings, preferences and encrypted recovery data. Do not uninstall or clear app data to update the name/icon. The configured merchant/store name is independent of the app name; backend and web branding are unchanged.
 
 ## Build and install
 

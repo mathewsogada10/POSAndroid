@@ -7,9 +7,11 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.mogada.pos.BuildConfig
+import com.mogada.pos.R
 import com.mogada.pos.ui.PosState
 import com.mogada.pos.ui.components.*
 
@@ -32,7 +34,7 @@ fun LoginScreen(
     ) {
         Spacer(Modifier.height(24.dp))
         Text(
-            "mogada",
+            stringResource(R.string.app_name),
             style = MaterialTheme.typography.displaySmall,
             fontWeight = FontWeight.SemiBold,
             color = MaterialTheme.colorScheme.primary,
